@@ -4717,5 +4717,75 @@
       "RSI14": 39.13,
       "range_position_%": 27.1
     }
+  },
+  {
+    "date_ist": "2026-12-22",
+    "generated_at": "2026-12-22 16:09:36 IST",
+    "rule_bias": "NEUTRAL",
+    "rule_confidence": "LOW",
+    "ai": {
+      "enabled": false,
+      "status": "CHIEF AI ANALYSIS ERROR",
+      "provider": "Gemini",
+      "model": "gemini-2.5-flash",
+      "market_regime": "MIXED / RANGE",
+      "bias": "NEUTRAL",
+      "confidence": "LOW",
+      "decision_score": 47.0,
+      "thesis": "Chief AI reasoning is unavailable; the scenario framework below is generated from the independently calculated evidence.",
+      "bull_case": "Conditional bullish case: NIFTY holds above its 20D SMA and Bank Nifty confirms strength.",
+      "base_case": "Base case: follow the current neutral rule-based framework (47.0/100) while waiting for fresh confirmation.",
+      "bear_case": "Conditional bearish case: NIFTY loses its 20D SMA while volatility expands.",
+      "key_levels": [],
+      "invalidation": "The market view is invalidated when price structure and volatility move materially against the evidence pack.",
+      "drivers": [
+        "NIFTY below 20D SMA",
+        "NIFTY above 50D SMA",
+        "News tone is mixed after evidence weighting",
+        "24 insufficient-evidence story/stories given reduced weight"
+      ],
+      "risks": [
+        "Chief AI adjudication is unavailable; verify fresh live evidence before acting."
+      ],
+      "watchlist_focus": [],
+      "conflicts": [],
+      "evidence_quality": "MODERATE",
+      "confidence_reasons": [
+        "Scenario cases are rule-based because the Chief AI call was unavailable."
+      ],
+      "news_impact": [],
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/d"
+    },
+    "decision": {
+      "score": 47.0,
+      "bias": "NEUTRAL",
+      "confidence": "LOW",
+      "regime": "MIXED / RANGE",
+      "positive_factors": 1,
+      "negative_factors": 1,
+      "evidence": [
+        "NIFTY below 20D SMA",
+        "NIFTY above 50D SMA",
+        "News tone is mixed after evidence weighting",
+        "24 insufficient-evidence story/stories given reduced weight"
+      ],
+      "bull_trigger": "NIFTY holds above its 20D SMA and Bank Nifty confirms strength.",
+      "bear_trigger": "NIFTY loses its 20D SMA while volatility expands.",
+      "invalidation": "The market view is invalidated when price structure and volatility move materially against the evidence pack.",
+      "methodology": "Transparent rule-weighted evidence score. News direction is weighted by claim status; disputed claims are excluded and insufficient-evidence claims receive reduced weight. This is not a probability or trading recommendation."
+    },
+    "levels": {
+      "NIFTY close": 25465.2,
+      "Previous close": 25562.55,
+      "5D return %": -1.68,
+      "20D return %": 0.46,
+      "5D SMA": 25616.65,
+      "20D SMA": 25787.43,
+      "50D SMA": 24627.87,
+      "20D high": 26150.55,
+      "20D low": 25247.85,
+      "RSI14": 42.66,
+      "range_position_%": 24.1
+    }
   }
 ]
